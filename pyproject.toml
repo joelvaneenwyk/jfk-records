@@ -12,5 +12,11 @@ dependencies = [
     "urllib3>=2.3.0",
 ]
 
+[tool.uv.workspace]
+members = ["src/convert"]
+
 [dependency-groups]
-dev = ["mypy>=1.15.0", "ruff>=0.11.1"]
+dev = [
+    "mypy>=1.15.0",
+    "ruff>=0.11.1",
+]
